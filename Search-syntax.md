@@ -21,7 +21,7 @@ If the word `-time` is the first of the query, it is removed and the remaining q
 
 ### GMT Offset search
 
-If the word `-offset` is the first of the query, it is removed and the remaining query is used to perform an _inexact search_ in the GMT offset of a timezone (eg. "GMT +01:00", "+01").
+If the word `-gmt` is the first of the query, it is removed and the remaining query is used to perform an _inexact search_ in the GMT offset of a timezone (eg. "GMT +01:00", "+01").
 
 ### tzname search
 
