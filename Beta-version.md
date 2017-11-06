@@ -18,5 +18,7 @@ Using this work-flow, develop branch should be more or less stable and not diffe
 
 Please, note that the bot do not automatically update when new commits are pushed to the branch. A bot administrator must issue a command telling the bot to update itself. So there is the possibility that the bot is not running on the latest commit of the branch.
 
+You can check the running version of the bot using the `/version` command on it.
+
 Please, contact [support](https://t.me/WorldTimesInfo) if you would like the beta bot to be updated when it is not running the latest version.
 The production bot update policy is decided by the bot administrators, so please, do not ask to update it.
