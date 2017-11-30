@@ -1,4 +1,4 @@
-This page describes how [@WorldTimesBot](https://t.me/WorldTimesBot) handles the searches it receives.
+This page describes how [@ClockBot](https://t.me/ClockBot) handles the searches it receives.
 
 ## No search query (default results)
 
@@ -50,7 +50,7 @@ Note that others will see the results you send using this bot on the language th
 So, if you have your Operating System language set to a different language than the language you usually chat in Telegram, that might annoy you (or them).
 Please, [create an issue](https://github.com/alvarogzp/clock-bot/issues/new) if you need to control the language in which the results are sent.
 
-### Definition of inexact search as used by WorldTimesBot
+### Definition of inexact search as used by ClockBot
 
 An inexact search on a field will match if _any_ of the following conditions is true:
 * the query matches exactly the field (highest priority)
