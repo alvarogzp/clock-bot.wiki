@@ -20,5 +20,5 @@ Please, note that the bot do not automatically update when new commits are pushe
 
 You can check the running version of the bot using the `/version` command on it.
 
-Please, contact [support](https://t.me/WorldTimesInfo) if you would like the beta bot to be updated when it is not running the latest version.
+Please, contact [support](https://t.me/ClockInfo) if you would like the beta bot to be updated when it is not running the latest version.
 The production bot update policy is decided by the bot administrators, so please, do not ask to update it.
