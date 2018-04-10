@@ -12,15 +12,15 @@ Also, depending on your interaction with ClockBot, the following information is 
 * For **private messages** with the ClockBot (eg. commands), the **full message** is received.
 * For **inline queries**, the **full query** is received.
 
-Finally, if you add ClockBot to a group, the following information is received from it:
+Finally, if you add ClockBot to a **group**, the following information is received from it:
 * Members who join or are invited
 * Members who left or are kicked
 * Group information changes (title, photo, etc.)
 * Messages that reply ClockBot or contain commands directed to ClockBot (other messages are not received *unless* ClockBot is given admin permissions on the group)
 * Other information we are not aware of may be received
 
-All the previous information is stored when received during normal operation. This information may be used to analyze ClockBot abuse or attack attempts. It may also be used to get anonymous information on how the bot is used, to detect bugs, improve the user experience with the bot and center development efforts on what really matters.
+All the previous information is **stored** when received during normal operation. This information may be used to analyze ClockBot abuse or attack attempts. It may also be used to get anonymous information on how the bot is used, to detect bugs, improve the user experience with the bot and center development efforts on what really matters.
 
-This received information will never be sold nor shared with anyone other than the ClockBot core development team for the purposes described above. You can ask your data to be sent to you and/or be removed completely on the [support group](https://t.me/ClockSupport).
+This received information will **never be sold nor shared with anyone** other than the ClockBot core development team for the purposes described above. You can ask your data to be sent to you and/or be removed completely on the [support group](https://t.me/ClockSupport).
 
 Thanks for using [@ClockBot](https://t.me/ClockBot).
