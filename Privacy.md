@@ -21,6 +21,6 @@ Finally, if you add ClockBot to a **group**, the following information is receiv
 
 **All the previous information is stored** when received during normal operation. This information will be used to analyze ClockBot abuse or attack attempts. It may also be used to get anonymous information on how the bot is used, to detect bugs, improve the user experience with the bot and center development efforts on what really matters.
 
-This received information will **never be sold nor shared with anyone** other than the ClockBot core development team for the purposes described above. If you want your data to be sent to you and/or be removed completely, please contact us on the [support group](https://t.me/ClockSupport).
+This received information will **never be sold nor shared with anyone** other than the ClockBot core development team for the purposes described above. If you want your data to be sent to you and/or be removed completely from our side, please contact us on the [support group](https://t.me/ClockSupport).
 
 Thanks for using [@ClockBot](https://t.me/ClockBot).
