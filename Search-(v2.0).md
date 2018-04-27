@@ -17,10 +17,12 @@ If a search query is present, timezones are searched and returned in the followi
 
 The following search parameters allow you to have more fine-grained control on how a search is performed. But they come at the expense of making slower searches (they may take more time to return results, so please be patient).
 
-They can be freely added to a search query separated by spaces from other parameters or query string.
+They can be freely added to a search query separated by spaces from other parameters or basic query string.
 To use them, you must specify its name followed by a colon (`:`) and the value of the parameter.
 
 Examples: "los angeles country:us", "country:es lang:en", "time:13:04 indiana".
+
+If there is more than one paramater specified on a query (or a parameter and a basic search query) and they produce different result sets, they are combined and only those results included in all parameters and basic search query are returned to you.
 
 ### `lang` (language)
 
