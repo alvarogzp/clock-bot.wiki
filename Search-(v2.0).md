@@ -61,7 +61,7 @@ To change that, you should change that language so that Telegram sends us anothe
 Note that others will see the results you send using this bot on the language they were presented to you.
 So, if you have your Operating System language set to a different language than the language you usually chat in Telegram, that might annoy you (or them).
 
-For queries, you can use the [lang](#lang-language) parameter to change the language of that specific query.
+For queries, you can use the [lang](#lang-language) parameter to change the language of a query.
 
 ### Definition of inexact search as used by ClockBot
 
