@@ -11,23 +11,36 @@ If a search query is present, timezones are searched and returned in the followi
 * Then, if there is a country with the code of your query (eg. "es", "us", "de"), all the timezones of the country are added.
 * Next, an [inexact search](#definition-of-inexact-search-as-used-by-clockbot) is performed in the following fields:
   * The zone code name (eg. "Europe/Madrid").
-  * The translated-to-your-locale zone location and names (eg. "España (Madrid)", "Hora de Europa Central", "CEST")
+  * The zone locations and names translated to your language and in the English version (eg. "España (Madrid)", "Hora de Europa Central", "CEST", "British Summer Time")
 
 ## Advanced search
 
-These searches are slower (they take more time to return results, so please be patient) but provide some additional fields to perform a search on.
+The following search parameters allow you to have more fine-grained control on how the search is performed. But they come at the expense of making slower searches (they may take more time to return results, so please be patient).
 
-### Time search
+They may be freely added to a search query separated by spaces from other parameters or query string.
+To use them, you must specify its name followed by a colon (`:`) and the value of the parameter.
 
-If the word `-time` is the first of the query, it is removed and the remaining query is used to perform an _inexact search_ on the current time on all timezones (eg. "10:23:19") in your locale default format.
+Examples: "los angeles country:us", "country:es lang:en", "time:13:04 indiana".
 
-### GMT Offset search
+### `lang` (language)
 
-If the word `-gmt` is the first of the query, it is removed and the remaining query is used to perform an _inexact search_ in the GMT offset of a timezone (eg. "GMT +01:00", "+01").
+This parameter allows you to change the language that is used for the query. It affects the language in which the search query is processed and the language in which the results are returned. It must be an [IETF language tag](https://en.wikipedia.org/wiki/IETF_language_tag) (eg. "en", "es", "es-ES", "en-GB").
 
-### tzname search
+### `country` (country)
 
-If the word `-tzname` is the first of the query, it is removed and the remaining query is used to perform an _inexact search_ on the tzname of the timezones (eg. "CEST", "PDT").
+This parameter filters the current search to only those timezones included in the specified country. The country must be specified as a 2-letter country-code (eg. "us", "es", "gb").
+
+### `time` (time search)
+
+The value of this parameter is used to perform an _inexact search_ on the current time on all timezones (eg. "10:23:19") in the current language default format.
+
+### `gmt` (GMT offset search)
+
+The value of this parameter is used to perform an _inexact search_ in the GMT offset of a timezone (eg. "GMT +01:00", "+01").
+
+### `tzname` (tzname search)
+
+The value of this parameter is used to perform an _inexact search_ on the tzname of the timezones (eg. "CEST", "PDT").
 
 
 ***
@@ -36,8 +49,7 @@ If the word `-tzname` is the first of the query, it is removed and the remaining
 
 ### What language is being used?
 
-Searches on translatable fields will be performed on the translated version for your locale.
-Also, results will be translated to your locale.
+By default, your current locale will be used to perform searches on translatable fields and to provide translated results to you.
 
 Your locale is obtained from Telegram, which sends it to us with each request in the form of a locale code (eg. "es-ES", "en-US").
 Telegram usually obtains that locale code from your Operating System language (eg. Android, iOS, Ubuntu, Windows) or Telegram Client language.
@@ -48,7 +60,8 @@ To change that, you should change that language so that Telegram sends us anothe
 
 Note that others will see the results you send using this bot on the language they were presented to you.
 So, if you have your Operating System language set to a different language than the language you usually chat in Telegram, that might annoy you (or them).
-Please, [create an issue](https://github.com/alvarogzp/clock-bot/issues/new) if you need to control the language in which the results are sent.
+
+For queries, you can use the [lang](#lang-language) parameter to change the language of that specific query.
 
 ### Definition of inexact search as used by ClockBot
 
