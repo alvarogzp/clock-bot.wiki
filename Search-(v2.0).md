@@ -15,9 +15,9 @@ If a search query is present, timezones are searched and returned in the followi
 
 ## Advanced search
 
-The following search parameters allow you to have more fine-grained control on how the search is performed. But they come at the expense of making slower searches (they may take more time to return results, so please be patient).
+The following search parameters allow you to have more fine-grained control on how a search is performed. But they come at the expense of making slower searches (they may take more time to return results, so please be patient).
 
-They may be freely added to a search query separated by spaces from other parameters or query string.
+They can be freely added to a search query separated by spaces from other parameters or query string.
 To use them, you must specify its name followed by a colon (`:`) and the value of the parameter.
 
 Examples: "los angeles country:us", "country:es lang:en", "time:13:04 indiana".
