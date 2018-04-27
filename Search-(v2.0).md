@@ -11,7 +11,7 @@ If a search query is present, timezones are searched and returned in the followi
 * Then, if there is a country with the code of your query (eg. "es", "us", "de"), all the timezones of the country are added.
 * Next, an [inexact search](#definition-of-inexact-search-as-used-by-clockbot) is performed in the following fields:
   * The zone code name (eg. "Europe/Madrid").
-  * The zone locations and names translated to your language and in the English version (eg. "España (Madrid)", "Hora de Europa Central", "CEST", "British Summer Time")
+  * The zone locations and names translated to your language and on the English version (eg. "España (Madrid)", "Hora de Europa Central", "CEST", "British Summer Time")
 
 ## Advanced search
 
