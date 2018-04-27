@@ -9,7 +9,7 @@ If you call the bot in inline mode without adding any search query, your country
 If a search query is present, timezones are searched and returned in the following order:
 * First, if there is a zone with the exact code name that you inserted (eg. "Europe/Madrid"), it is added to the results.
 * Then, if there is a country with the code of your query (eg. "es", "us", "de"), all the timezones of the country are added.
-* Next, an [inexact search](#definition-of-inexact-search-as-used-by-worldtimesbot) is performed in the following fields:
+* Next, an [inexact search](#definition-of-inexact-search-as-used-by-clockbot) is performed in the following fields:
   * The zone code name (eg. "Europe/Madrid").
   * The translated-to-your-locale zone location and names (eg. "España (Madrid)", "Hora de Europa Central", "CEST")
 
